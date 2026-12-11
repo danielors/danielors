@@ -1,6 +1,6 @@
 # Daniel Ors
 
-**Senior Engineering Leader | Full-Stack | Cloud | GenAI**
+**Principal Software Engineer | Full-Stack | Cloud | GenAI**
 
 [![GitHub](https://img.shields.io/badge/GitHub-danielors-181717?logo=github)](https://github.com/danielors)
 [![Website](https://img.shields.io/badge/Website-danielors.com-0A66C2?logo=google-chrome)](https://danielors.com)
@@ -12,7 +12,7 @@ I build scalable software for teams that need reliability, speed, and measurable
 
 ## About
 
-I am a Senior Software Engineer based in Nashville, TN, with 10+ years of experience across federal programs, enterprise consulting, and technical leadership. I work across JavaScript/TypeScript, React, Node.js, Python, PostgreSQL, and cloud platforms including AWS and GCP.
+I am a Principal Software Engineer based in Nashville, TN, with 10+ years of experience across federal programs, enterprise consulting, and technical leadership. I work across JavaScript/TypeScript, React, Node.js, Python, PostgreSQL, and cloud platforms including AWS and GCP.
 
 I care deeply about accessibility and inclusive product design. I was born with profound hearing loss and wear a cochlear implant, which shapes how I approach user experience, communication, and engineering quality.
 
